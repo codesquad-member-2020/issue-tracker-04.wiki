@@ -25,6 +25,6 @@
 [Making table cells reorderable](https://www.ralfebert.de/ios-examples/uikit/uitableviewcontroller/reorderable-cells/) 
 
 ## 제.안.
-[Suggestion](https://youtu.be/Qq3Evspeea8)
-
+- [Suggestion](https://youtu.be/Qq3Evspeea8)
+- [Engineering for Testability - WWDC 2017 - Videos - Apple Developer](https://developer.apple.com/videos/play/wwdc2017/414)
 
