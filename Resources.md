@@ -11,7 +11,20 @@
 ![buildandrun1](https://koenig-media.raywenderlich.com/uploads/2017/12/buildandrun1-273x500.png)
 
 ## TableView 미리 불러오기
-UITableView DataSource Prefetching
-https://fluffy.es/prefetching/#batch
+[UITableView DataSource Prefetching](https://fluffy.es/prefetching/#batch)    
 
 ## unwind segue
+
+## TableView Multi Row Selection
+[TableView Multi Row Selection](https://medium.com/@mrachamallu/multiple-row-selection-with-check-buttons-for-uitableviewcells-programmatically-efb36507891)
+
+## tableView(_:shouldIndentWhileEditingRowAt:
+[tableView(_:shouldIndentWhileEditingRowAt:) Apple 문서](https://developer.apple.com/documentation/uikit/uitableviewdelegate/1614873-tableview)
+
+## Table Cell Reorderable
+[Making table cells reorderable](https://www.ralfebert.de/ios-examples/uikit/uitableviewcontroller/reorderable-cells/) 
+
+## 제.안.
+[Suggestion](https://youtu.be/Qq3Evspeea8)
+
+
