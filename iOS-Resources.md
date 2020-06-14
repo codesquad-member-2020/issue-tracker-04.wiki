@@ -24,7 +24,14 @@
 ## Table Cell Reorderable
 [Making table cells reorderable](https://www.ralfebert.de/ios-examples/uikit/uitableviewcontroller/reorderable-cells/) 
 
+## Authenticationservices
+[authenticationservices를 이용한 OAuth 로그인](https://developer.apple.com/documentation/authenticationservices/authenticating_a_user_through_a_web_service)
+
+## Apple Login
+[Implementing User Authentication with Sign in with Apple](https://developer.apple.com/documentation/authenticationservices/implementing_user_authentication_with_sign_in_with_apple)
+[zedd 블로그](https://zeddios.tistory.com/781)
+
 ## 제.안.
-- [Suggestion](https://youtu.be/Qq3Evspeea8)
+- [Skeleton](https://youtu.be/Qq3Evspeea8)
 - [Engineering for Testability - WWDC 2017 - Videos - Apple Developer](https://developer.apple.com/videos/play/wwdc2017/414)
 
