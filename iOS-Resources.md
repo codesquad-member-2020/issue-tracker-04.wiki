@@ -1,6 +1,7 @@
 # Sign in with AppleID
 - [Video](https://developer.apple.com/videos/play/wwdc2019/706/)
 - [Get started](https://developer.apple.com/sign-in-with-apple/get-started/)
+- [Sign in with Apple REST API | Apple Developer Documentation](https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_rest_api)
 
 # iOS
 ## 댓글 구현
