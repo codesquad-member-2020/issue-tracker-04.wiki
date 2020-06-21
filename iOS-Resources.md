@@ -33,6 +33,10 @@
 [Implementing User Authentication with Sign in with Apple](https://developer.apple.com/documentation/authenticationservices/implementing_user_authentication_with_sign_in_with_apple)
 [zedd 블로그](https://zeddios.tistory.com/781)
 
+## 하단 메뉴 (Child View Controller)
+[하단 메뉴 참고한 자료](https://github.com/PrashantKT/BottomCardView)
+[child view controllers 참고한 자료](https://www.swiftbysundell.com/basics/child-view-controllers/)
+
 ## 제.안.
 - [Skeleton](https://youtu.be/Qq3Evspeea8)
 - [Engineering for Testability - WWDC 2017 - Videos - Apple Developer](https://developer.apple.com/videos/play/wwdc2017/414)
